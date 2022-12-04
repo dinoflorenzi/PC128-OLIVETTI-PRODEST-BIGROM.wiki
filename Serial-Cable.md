@@ -3,6 +3,6 @@ The hardware interface consist of an UART to USB ADAPTER like CH340G or equivale
 
 ![](https://github.com/dinoflorenzi/PC128-OLIVETTI-PRODEST-BIGROM/blob/main/SERIAL-INTERFACE/IMG_20221204_190650.jpg)
 
-![](https://github.com/dinoflorenzi/PC128-OLIVETTI-PRODEST-BIGROM/blob/main/SERIAL-INTERFACE/IMG_20221204_190173.jpg)
+![](https://github.com/dinoflorenzi/PC128-OLIVETTI-PRODEST-BIGROM/blob/main/SERIAL-INTERFACE/IMG_20221204_190713.jpg)
 
-![](https://github.com/dinoflorenzi/PC128-OLIVETTI-PRODEST-BIGROM/blob/main/SERIAL-INTERFACE/IMG_20221204_190650.jpg)
+![](https://github.com/dinoflorenzi/PC128-OLIVETTI-PRODEST-BIGROM/blob/main/SERIAL-INTERFACE/IMG_20221204_191556.jpg)

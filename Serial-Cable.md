@@ -1,6 +1,6 @@
-# Hardware Interface
-The hardware interface consist of an UART to USB ADAPTER like CH340G or equivalent connected to a DB9 female connector.
-GND -> DB9-9
+## **Hardware Interface**
+The hardware interface consist of an UART to USB ADAPTER like CH340G or equivalent connected to a DB9 female connector as follow.
+<br>GND -> DB9-9</br>
 RXD -> DB9-4
 TXD -> DB9-3
 
